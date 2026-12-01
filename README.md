@@ -10,10 +10,12 @@ This repository discloses a series of **missing object-level authorization** vul
 | 2 | [ZTA-2026-002](ZTA-2026-002-unbindwhitelist-idor.md) | `personnel.unbindWhitelist` — arbitrary whitelist deletion | CNVD-C-2026-1094628 | 6.5 |
 | 3 | [ZTA-2026-003](ZTA-2026-003-action-comment-idor.md) | `action.comment` — cross-object comment injection | CNVD-C-2026-1094896 | 4.3 |
 | 4 | [ZTA-2026-004](ZTA-2026-004-action-undelete-idor.md) | `action.undelete` — arbitrary restore of deleted objects | CNVD-C-2026-1095017 | 6.5 |
+| 5 | [ZTA-2026-005](ZTA-2026-005-artifact-download-idor.md) | `artifact.downloadArtifact` — artifact library split-object IDOR + zero-ACL tree enumeration | pending | 6.5 |
+| 6 | [ZTA-2026-006](ZTA-2026-006-tree-write-idor.md) | `tree.delete/edit` — arbitrary tree node deletion/tampering | pending | 8.1 |
 
 ## Common Root Cause
 
-All four vulnerabilities share one defect pattern: **business methods lack object-level authorization checks**. The ZenTao framework controls *feature-level* access (whether a role may use a function at all) but widespread *object-level* checks (whether the caller may touch this specific object) are missing, while object IDs are sequential integers that are trivially enumerable.
+All vulnerabilities share one defect pattern: **business methods lack object-level authorization checks**. The ZenTao framework controls *feature-level* access (whether a role may use a function at all) but widespread *object-level* checks (whether the caller may touch this specific object) are missing, while object IDs are sequential integers that are trivially enumerable.
 
 ## Disclosure Timeline
 
