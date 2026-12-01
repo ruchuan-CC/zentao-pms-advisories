@@ -8,7 +8,7 @@
 | **Component** | `module/tree/control.php` → `delete()`, `edit()` (same pattern in `manageChild()`, `updateOrder()`); `module/tree/model.php` → `remove()` |
 | **Class** | Missing Authorization (CWE-862), IDOR (CWE-639) |
 | **CVSS 3.1** | `AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H` = **8.1 High** |
-| **CNVD** | pending submission |
+| **CNVD** | CNVD-C-2026-1097079 |
 
 ## Summary
 

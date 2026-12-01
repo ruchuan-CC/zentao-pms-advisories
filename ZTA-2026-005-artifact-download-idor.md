@@ -8,7 +8,7 @@
 | **Component** | `module/artifact/control.php` → `downloadArtifact()`, `ajaxGetFolders()`, `ajaxGetDirParentItems()` |
 | **Class** | Missing Authorization (CWE-862), IDOR (CWE-639) |
 | **CVSS 3.1** | `AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N` = **6.5 Medium** (real-world impact can reach Critical when artifact libraries store release packages / signing keys) |
-| **CNVD** | pending submission |
+| **CNVD** | CNVD-C-2026-1097071 |
 
 ## Summary
 
